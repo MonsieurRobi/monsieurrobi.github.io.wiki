@@ -7,6 +7,10 @@
 - spectacle dans le lieu d'1h30 s'inscrit dans une expérience plus globale
 - le spectateur est invité à contribuer avant, pendant et après le spectacle
 
+# Le personnage
+
+Séducteur, envie d'être célèbre, conférencier (à la manière d'Astier)
+
 # Conduite
 
 Un tableau avec tout plein de nombres. Edgar retourne le problème dans tous les sens. Il ne voit pas où est la faille. Il est possible de faire l'Olympia
@@ -29,10 +33,12 @@ Comment remplir la salle :
 - monter une chorale
 makey makey
 
+Inscrire le spectacle dans une perspective historique : de la préhistoire à l'Olympia de Monsieur Robi
+
 - tournée avant l'olympia chez les gens
 utilisation de l'app de geolocalisation
 
-- il y a des merdes qui ont fait l'olympia. Reprises 
+- il y a des merdes qui ont fait l'olympia. Il y a moyen de faire aussi bien 
 - avant spectacle : dedicaces, chansons, 
 - il nous faut des chansons
 J'en ai 3 dans mon répertoire. Je tiendrai pas 1h30 :(

@@ -2,7 +2,7 @@
 
 
 - objectif : préparer ensemble l'Olympia 2020 (Paris JO 20XX)
-- créer, apprendre, partager (Conférence TED) 
+- créer, apprendre, partager (Sketch à écrire à la manière d'une conférence TED) 
 - le public est associé à la conception du spectacle
 - spectacle dans le lieu d'1h30 s'inscrit dans une expérience plus globale
 - le spectateur est invité à contribuer avant, pendant et après le spectacle

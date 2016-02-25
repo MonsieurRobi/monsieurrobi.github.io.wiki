@@ -20,17 +20,16 @@ Séducteur, envie d'être célèbre, conférencier (à la manière d'Astier, ou 
 
 Un tableau avec tout plein de nombres. Edgar retourne le problème dans tous les sens. Il ne voit pas où est la faille. Il est possible de faire l'Olympia
 
-Objectif : être une star (ou "envoyer qq à l'Olympia. Je propose que ce qq, ce soit moi. Qui est contre ?). Peu importe les chansons, si je fais l'olympia, c'est que forcément, c'est de qualité ce que je fais. Donc on va pas s'emmerder non plus.
-OU on est dans le partage, l'essentiel, c'est que l'un d'entre nous le fasse. Mais c'est une aventure collective.
+Objectif : être une star. Peu importe les chansons, si je fais l'olympia, c'est que forcément, c'est de qualité ce que je fais. Donc on va pas s'emmerder non plus.
 
 Pour que j'ai du monde qui vienne, il me faut un bon article dans les Inrockuptibles ou Télérama.
 Le mieux, c'est que j'écrive direct le papier. Enfin, on appelle ça un communiqué de presse. Que le journaliste recopiera.
 
-Je vous propose donc qu'on écrive ensemble l'article de Télérama
+Je vous propose donc qu'on écrive ensemble l'article de Télérama (dernière phrase d'artistes exemple)
 
-Séquence écriture collective du communiqué
+Séquence écriture collective du communiqué.
 
-Chanson sur la nana du 1er rang qui me trouble
+Chanson sur la nana du 1er rang qui me trouble.
 
 Retour sur l'objectif olympia
 

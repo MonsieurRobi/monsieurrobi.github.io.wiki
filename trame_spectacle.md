@@ -6,6 +6,7 @@
 - le public est associé à la conception du spectacle
 - spectacle dans le lieu d'1h30 s'inscrit dans une expérience plus globale
 - le spectateur est invité à contribuer avant, pendant et après le spectacle
+- faire une expérience sociologique en live
 
 # Le personnage
 

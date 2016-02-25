@@ -11,6 +11,8 @@
 - Vidéo des télé-crochet de Robi : passages ratés et humiliants ? (The Voice, Nouvelle Star, ONDAR, le seul passage où on m'a laissé aller jusqu'au bout, c'est vivement Dimanche)
 - Monsieur Robi porte un badge et invite tout le monde à se badger également. Histoire de pouvoir s'appeler par son prénom et pas comme "la fille séduisante du 1er rang" c'est moins gênant. Surtout pour m'adresser à cette jeune fille que j'aurais appelé "l'autre".
 - On est dans le salon d'Amélie, qui a provoqué cette réunion comme un kick of de la cellule de Montigny. C'est une formation en accéléré qui vous permettra d'être autonome. Vous vous attendez à des informations descendantes, mais non...
+- tournée avant l'olympia chez les gens
+utilisation de l'app de géolocalisation
 
 # Le personnage
 
@@ -36,14 +38,12 @@ Retour sur l'objectif olympia
 Comment remplir la salle : 
 - que les gens sachent que c'est top : postez tout de suite sur twitter et facebook que c'est l'éclate
 - monter une chorale
-makey makey
+make makes (cf appli iPhone : TableDrum)
 
-Inscrire le spectacle dans une perspective historique : de la préhistoire à l'Olympia de Monsieur Robi
+Inscrire le spectacle dans une perspective historique : de la préhistoire à l'Olympia de Monsieur Robi (ce qui motive les gens, c'est d'inscrire la tache courante - faire l'Olympia) dans une dimension historique)
+Ya eu Piaf, Brel, Ferré, Dorothée, Les frérots de la Vega... Bon, tout se fait pas sur le talent.
 
-- tournée avant l'olympia chez les gens
-utilisation de l'app de geolocalisation
-
-- il y a des merdes qui ont fait l'olympia. Il y a moyen de faire aussi bien 
+- il y a des merdes qui ont fait l'Olympia. Il y a moyen de faire aussi bien 
 - avant spectacle : dedicaces, chansons, 
 - il nous faut des chansons
 J'en ai 3 dans mon répertoire. Je tiendrai pas 1h30 :(
@@ -63,10 +63,6 @@ Instant écologie, ce qui nous motive, etat d'urgence
 - les devoirs pour la prochaine fois
 
 - adhésion à l'association
-
-
-
-
 
 # Appli spectacle
 - recenser les compétences 

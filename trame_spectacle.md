@@ -8,6 +8,7 @@
 - le spectateur est invité à contribuer avant, pendant et après le spectacle
 - faire une expérience sociologique en live
 - le public repart avec une chanson à lui
+- Vidéo des télé-crochet de Robi : passages ratés et humiliants ? (The Voice, Nouvelle Star)
 
 # Le personnage
 

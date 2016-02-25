@@ -9,6 +9,7 @@
 - faire une expérience sociologique en live
 - le public repart avec une chanson à lui
 - Vidéo des télé-crochet de Robi : passages ratés et humiliants ? (The Voice, Nouvelle Star, ONDAR, le seul passage où on m'a laissé aller jusqu'au bout, c'est vivement Dimanche)
+- Monsieur Robi porte un badge et invite tout le monde à se badger également. Histoire de pouvoir s'appeler par son prénom et pas comme "la fille séduisante du 1er rang" c'est moins gênant. Surtout pour m'adresser à cette jeune fille que j'aurais appelé "l'autre".
 
 # Le personnage
 

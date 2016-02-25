@@ -85,5 +85,5 @@ Instant écologie, ce qui nous motive, etat d'urgence
 # Influences
 
 - Gustave Parking (hyper actif, qui va dans tous les sens... Poésie, politique (mélange des genres)
-- Alexandre Astier (Exo conférence : on apprend des choses + c'est drôle : savoir anthropologique, ...)
+- Alexandre Astier (Exo conférence : on apprend des choses + c'est drôle : savoir anthropologique, ...) OU dans son sketch de la physique quantique.
 - "La vérité sur ce qui nous motive" (Daniel Pink)

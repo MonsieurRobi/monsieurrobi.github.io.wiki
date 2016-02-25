@@ -84,3 +84,4 @@ Instant écologie, ce qui nous motive, etat d'urgence
 
 - Gustave Parking (hyper actif, qui va dans tous les sens... Poésie, politique (mélange des genres)
 - Alexandre Astier (Exo conférence : on apprend des choses + c'est drôle)
+- "La vérité sur ce qui nous motive" (Daniel Pink)

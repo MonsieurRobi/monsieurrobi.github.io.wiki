@@ -1,7 +1,7 @@
 # Idées en vrac
 
 
-- objectif : préparer ensemble l'olympia 2020
+- objectif : préparer ensemble l'Olympia 2020
 - créer, apprendre, partager
 - le public est associé à la conception du spectacle
 - spectacle dans le lieu d'1h30 s'inscrit dans une expérience plus globale

@@ -79,3 +79,8 @@ Instant écologie, ce qui nous motive, etat d'urgence
 
 - chaquejourjechangelemonde.com
 - organiserdesconcertsadomicile
+
+# Influences
+
+- Gustave Parking (hyper actif, qui va dans tous les sens... Poésie, politique (mélange des genres)
+- Alexandre Astier (Exo conférence : on apprend des choses + c'est drôle)

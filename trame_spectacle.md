@@ -8,7 +8,7 @@
 - le spectateur est invité à contribuer avant, pendant et après le spectacle
 - faire une expérience sociologique en live
 - le public repart avec une chanson à lui
-- Vidéo des télé-crochet de Robi : passages ratés et humiliants ? (The Voice, Nouvelle Star, le seul passage où on m'a laissé aller jusqu'au bout, c'est vivement Dimanche)
+- Vidéo des télé-crochet de Robi : passages ratés et humiliants ? (The Voice, Nouvelle Star, ONDAR, le seul passage où on m'a laissé aller jusqu'au bout, c'est vivement Dimanche)
 
 # Le personnage
 

@@ -52,7 +52,7 @@ Sarkozy
 Tout chez vous
 
 - chanson avec appli rimes
-- internationalisation
+- internationalisation (google translate dans un sens ou dans l'autre)
 
 - reprise purple rain, break my voice, ...
 

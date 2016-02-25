@@ -11,7 +11,7 @@
 
 # Le personnage
 
-Séducteur, envie d'être célèbre, conférencier (à la manière d'Astier)
+Séducteur, envie d'être célèbre, conférencier (à la manière d'Astier, ou des Chris Esquerre, ou des conf TED)
 
 # Conduite
 
